@@ -1,0 +1,6 @@
+node_modules/
+dist/
+*.log
+*.lnk
+.DS_Store
+/删除的文章/
